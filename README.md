@@ -22,11 +22,11 @@ Argo CD with Kustomize.
 
 | URL | Service | Login |
 |---|---|---|
-| https://shop.digitalwitch.online | Shop (flags at `/feature`, Locust at `/loadgen/`, AI chat at `/chatbot/`) | public |
-| https://grafana.digitalwitch.online | Grafana | Grafana admin (`grafana-admin` Secret) |
-| https://jaeger.digitalwitch.online | Jaeger | basic auth |
-| https://prometheus.digitalwitch.online | Prometheus | basic auth |
-| https://logs.digitalwitch.online | OpenSearch Dashboards | basic auth |
+| https://shop.dili9ja.shop | Shop (flags at `/feature`, Locust at `/loadgen/`, AI chat at `/chatbot/`) | public |
+| https://grafana.dili9ja.shop | Grafana | Grafana admin (`grafana-admin` Secret) |
+| https://jaeger.dili9ja.shop | Jaeger | basic auth |
+| https://prometheus.dili9ja.shop | Prometheus | basic auth |
+| https://logs.dili9ja.shop | OpenSearch Dashboards | basic auth |
 
 ## Prerequisites (EKS Terraform project)
 

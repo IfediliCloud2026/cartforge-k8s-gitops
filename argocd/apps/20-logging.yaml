@@ -12,7 +12,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/digitalwitchdemo/k8s-file.git
+    repoURL: https://github.com/IfediliCloud2026/cartforge-k8s-gitops.git
     targetRevision: main
     path: 20-logging
   destination:
